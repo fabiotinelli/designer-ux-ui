@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<title>Due proposte per una stamperia | Designer UX UI</title>
+<style>
+*{box-sizing:border-box}
+:root{
+ --fondo:#f8f6ef;--testo:#1b2232;--testo-tenue:#474e59;--bordo:#716f69;
+ --primario:#1b2840;--su-primario:#fff;--primario-hover:#353f62;
+ --selezione:#dce7ff;--su-selezione:#162c54;--barra:#1b2232;--su-barra:#fff;
+ --pannello:#30394a;--cornice:#e6e2d9;--dialogo:#fffcf6;--logo:#192546;
+ --focus:#163fc5;--contorno-focus:#fff;color-scheme:light;
+}
+:root[data-tema="scuro"]{
+ --fondo:#111621;--testo:#f3f1ec;--testo-tenue:#c3cad7;--bordo:#a2abbc;
+ --primario:#b5ceff;--su-primario:#0e274d;--primario-hover:#dce8ff;
+ --selezione:#354f78;--su-selezione:#f4f6ff;--barra:#1c2330;--su-barra:#f5f7ff;
+ --pannello:#242e3c;--cornice:#292f39;--dialogo:#262e3b;--logo:#c1d5ff;
+ --focus:#ffbd73;--contorno-focus:#121928;color-scheme:dark;
+}
+:root{color:var(--testo);background:var(--fondo);font:100%/1.48 system-ui,sans-serif}
+body,h1,h2,p,figure{margin:0}
+button{color:inherit;cursor:pointer;background:transparent;font:inherit;border:0;padding:0;min-height:44px}
+button:focus-visible{outline:3px solid var(--focus);box-shadow:0 0 0 3px var(--contorno-focus);outline-offset:3px}
+header{background:var(--barra);color:var(--su-barra);--focus:#ffcf80;--contorno-focus:#131923}
+#tema{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:.94rem;border-radius:22px;padding:0 12px;border:1px solid #abb8cc}
+#tema:hover,.choice button[aria-pressed=false]:hover{background:#434e63}
+#tema svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round}
+#tema[aria-pressed=true] .luna,#tema[aria-pressed=false] .sole{display:none}
+#tema[aria-pressed=true]{background:var(--selezione);color:var(--su-selezione)}
+#tema:active,.choice button:active,.open:active{transform:translateY(1px)}
+@media(prefers-reduced-motion:reduce){#tema:active,.choice button:active,.open:active{transform:none}}
+
+.bar,main,footer{width:min(1360px,89%);margin:auto}
+.bar,.brand,.controls,.choice,.meta,.name{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar{padding:10px 0}
+.bar b{font-size:15px;letter-spacing:-.02em;margin-right:auto}
+.choice{gap:4px;padding:3px;border-radius:10px;background:var(--pannello)}
+.choice button{padding:0 16px;font-size:15px;border-radius:7px}
+.choice [aria-pressed=true]{background:var(--selezione);color:var(--su-selezione);font-weight:600}
+.choice button:before{content:"";display:inline-block;width:12px;margin-right:5px}
+.choice [aria-pressed=true]:before{content:"✓"}
+.brand{padding:clamp(20px,3vw,48px) 0}
+.brand strong{font-size:clamp(28px,3.3vw,46px);line-height:1;letter-spacing:-.075em;display:flex;align-items:center;gap:9px}
+.logo{display:inline-block;width:.92em;height:.67em;background:radial-gradient(circle at 35% 50%,var(--logo) 44%,transparent 46%),radial-gradient(circle at 65% 50%,#db3725 44%,transparent 46%)}
+.brand>span:last-child{font-size:15px}
+.hero{display:grid;grid-template-columns:42fr 58fr;align-items:center;gap:3vw;padding-bottom:3vw}
+.stage{display:grid;place-items:center;position:relative;background:var(--cornice);padding:clamp(30px,3.8vw,60px);isolation:isolate}
+.stage:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(125deg,#fff5,transparent 58%,#584d3a13)}
+.art{display:block;width:100%;height:auto;box-shadow:1px 2px 3px #24170e24,7px 13px 20px #2c211028}
+.stage .art{width:min(96%,min(33vw,440px))}
+.copy{padding:0 0 0 1vw}
+h1,h2{font:normal clamp(68px,9vw,148px)/1 serif;letter-spacing:-.055em}
+.copy p{font-size:clamp(18px,1.55vw,24px);max-width:32ch;text-wrap:balance;margin:22px 0 14px;line-height:1.4}
+.dim{color:var(--testo-tenue)}
+.open{display:inline-flex;align-items:center;gap:22px;padding:14px 22px;margin-top:32px;background:var(--primario);color:var(--su-primario);border-radius:5px;font-weight:500}
+.open:hover{background:var(--primario-hover)}
+.controls{justify-content:flex-start;gap:10px;margin-top:clamp(44px,6vw,104px)}
+.controls button,.close{display:grid;place-items:center;border:1px solid var(--bordo);border-radius:50%;width:48px;height:48px;font-size:24px}
+.controls button:hover,.close:hover{background:var(--primario);color:var(--su-primario)}
+.controls span{margin-left:10px;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,50px);margin:32px 0 54px}
+#catalogo h1{font:600 clamp(38px,5vw,82px)/1.08 system-ui,sans-serif;letter-spacing:-.06em}
+#catalogo{padding-top:2vw}
+.card{display:block;width:100%;text-align:left}
+.card .art{box-shadow:0 2px 5px #1c232018}
+.name{margin-top:16px;font-size:clamp(23px,2.4vw,36px);letter-spacing:-.04em;font-weight:600}
+.card:hover .name span:first-child{text-decoration:underline;text-underline-offset:5px}
+.card .dim{display:block;margin-top:4px}
+.card .spec{display:block;text-wrap:balance;margin-top:10px;line-height:1.4}
+footer{padding:20px 0 30px;border-top:1px solid var(--bordo);display:flex;justify-content:space-between;gap:20px;align-items:baseline;color:var(--testo-tenue);font-size:15px}
+#nota{max-width:68ch}footer small{font-size:14px}
+dialog{background:var(--dialogo);color:var(--testo);border-radius:14px;width:min(90vw,800px);max-height:90dvh;padding:0;border:0}
+dialog::backdrop{background:#0d1426ab}
+.close{position:absolute;top:14px;right:14px;background:var(--dialogo)}
+.sheet{display:grid;grid-template-columns:44fr 56fr;align-items:center;gap:32px;padding:40px}
+h2{font-size:clamp(46px,6vw,80px)}
+.sheet p{margin:18px 0}dl{margin-bottom:0}dt{font-weight:600;margin-top:10px}dd{margin:0}
+body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+@media(min-width:721px) and (max-width:950px){.hero{grid-template-columns:45fr 55fr}.stage .art{width:100%}.copy{padding:0}.copy p{margin-top:15px}.open{margin-top:18px}.controls{margin-top:24px}.bar,main,footer{width:92%}}
+@media(max-width:720px){
+.bar,main,footer{width:90%}.bar{display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 0 12px}.bar b{font-size:14px}
+.choice{grid-column:1/-1;grid-row:2;justify-self:center}#tema{grid-row:1;grid-column:2;font-size:14px;padding:0 10px}
+.bar b span{display:none}
+.choice{width:100%;max-width:400px}.choice button{padding:0 3px;flex:1;font-size:14px}
+.brand>span:last-child{font-size:14px;text-align:right}.hero{display:flex;flex-direction:column-reverse;align-items:stretch;gap:22px;padding-bottom:25px}
+.stage{padding:22px}.stage .art{width:min(60%,260px)}.copy{padding:0;position:relative}
+h1{font-size:clamp(47px,12.7vw,74px);max-width:65%}
+.copy p{margin:10px 0 6px;font-size:17px;max-width:38ch}.controls{position:absolute;top:0;right:0;margin-top:0;gap:6px}.controls button{width:44px;height:44px}
+.controls span{display:none}.open{margin-top:18px;justify-content:space-between;width:100%}
+.grid{grid-template-columns:1fr;margin:22px 0 30px;gap:22px}
+.card{display:grid;grid-template-columns:39% 1fr;gap:16px;align-items:center}.name{margin:0;font-size:23px}
+.card .dim{font-size:14px}.card .spec{font-size:15px;margin-top:8px}
+.sheet{display:flex;flex-direction:column;padding:26px;gap:20px;align-items:flex-start}.sheet .art{width:55%;align-self:center}
+.sheet p{margin:10px 0}footer{display:block}footer small{display:block;margin-top:12px}
+}
+@media(max-width:370px){.brand>span:last-child{max-width:110px;line-height:1.1}.card{gap:12px}.name{font-size:21px}.card .spec{font-size:14px}}
+@media(prefers-reduced-motion:no-preference){.card .art{transition:transform .22s ease}.card:hover .art{transform:translateY(-4px)}}
+/* Le barre estendono il fondo fino al bordo. Testi e azioni rispettano i margini. */
+:root{--lato:max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))}
+header{padding-top:env(safe-area-inset-top,0px)}
+.bar,main,footer{max-width:calc(100% - 2 * var(--lato) - 24px)}
+footer{padding-bottom:max(30px,env(safe-area-inset-bottom,0px))}
+#testo{border:1px solid #abb8cc;display:flex;align-items:center;justify-content:center;gap:8px;min-width:44px;min-height:44px;padding:0 12px;border-radius:22px;font-size:.94rem}
+#testo>span:first-child{font-family:serif;font-size:13px}
+#testo>span:first-child span{font-size:20px;line-height:1}
+#testo:hover{background:#434e63}
+#testo[aria-pressed=true]{color:var(--su-selezione);background:var(--selezione)}
+#testo[aria-pressed=true] span:first-child{text-decoration:underline;text-underline-offset:3px}
+#torna{display:flex;align-items:center;gap:9px;font-weight:600;min-height:44px}
+#torna span{font-size:1.45em}
+#torna:hover{text-decoration:underline}
+#dettaglio{min-width:0;padding:16px 0 32px}
+#schedaInterna{background:var(--dialogo);border:1px solid var(--bordo);padding:clamp(16px,2.4vw,36px);margin-top:14px;gap:24px}
+#schedaInterna h2{font-size:clamp(42px,5.25vw,80px)}
+#schedaInterna .art{max-width:330px}
+#foglio,.sheet>div,.card,.card>span,.bar>*{min-width:0;overflow-wrap:anywhere}
+#scheda{width:min(calc(100vw - 2 * var(--lato) - 24px),800px);max-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px) - 40px)}
+#foglio{max-height:inherit;overflow:auto;padding-top:74px}
+#chiudi{z-index:2;right:10px;top:10px}
+#archivio.aperto #lista{display:none}
+#archivio.aperto #dettaglio{scroll-margin:20px}
+@media(min-width:900px){
+ :root:not(.grande) #archivio.aperto{display:grid;grid-template-columns: minmax(220px,26%) minmax(0,1fr);gap:4%;align-items:start}
+ :root:not(.grande) #archivio.aperto #lista{display:flex;flex-direction:column;gap:12px;margin:18px 0}
+ #archivio.aperto .card{display:grid;align-items:center;grid-template-columns:28% minmax(0,1fr);gap:15px;padding:12px;border-radius:10px}
+ #archivio.aperto .card[aria-expanded=true]{background:var(--selezione);color:var(--su-selezione)}
+ #archivio.aperto .card[aria-expanded=true] .dim{color:inherit}
+ #archivio.aperto .name{margin:0;font-size:clamp(17px,1.8vw,25px)}
+ #archivio.aperto .card .spec{display:none}
+ #archivio.aperto .card .dim{font-size:.875rem}
+ #archivio.aperto .card[aria-expanded=true] .name span:last-child{font-size:0}
+ #archivio.aperto .card[aria-expanded=true] .name span:last-child:after{font-size:18px;content:"✓"}
+}
+@media(max-width:1000px){#testo .etichetta,.bar b span{display:none}#testo{padding:0 8px}.bar{gap:7px}}
+@media(max-width:720px){
+ .bar{grid-template-columns:minmax(0,1fr) auto auto}
+ #testo{grid-column:2;grid-row:1}#tema{grid-column:3;grid-row:1}
+ #testo .etichetta{display:none}
+ .bar b{font-size:clamp(12px,3.55vw,15px)}
+ #tema{font-size:13px;padding:0 8px;gap:5px}
+ #schedaInterna .art{width:min(70%,245px);align-self:center}
+ #foglio{padding-top:62px}
+}
+@media(max-width:360px){#tema svg{display:none}}
+:root.grande{font-size:150%}
+.grande .bar{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:10px}
+.grande .bar b{font-size:.8rem;margin-right:auto}
+.grande #testo,.grande #tema,.grande .choice button{font-size:.78rem}
+.grande .choice{order:3;flex:1 0 100%;max-width:none;flex-wrap:wrap}
+.grande .choice button{flex:1 1 190px}
+.grande .controls{position:static;margin-top:16px}
+.grande .brand{flex-wrap:wrap}
+.grande .hero{display:flex;flex-direction:column-reverse;align-items:stretch}
+.grande .stage .art{width:min(260px,80%)}
+.grande #titolo{max-width:none;font-size:clamp(2.4rem,8vw,4.2rem)}
+.grande .copy p,.grande .card .dim,.grande .card .spec,.grande footer,.grande footer small,.grande .brand>span:last-child{font-size:1rem}
+.grande .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.grande .card,.grande .sheet,.grande footer{display:block}
+.grande .card .art,.grande .sheet .art{width:min(220px,90%);margin:0 auto 20px}
+.grande .name{font-size:1.3rem}
+.grande #titoloDettaglio,.grande #titoloScheda{font-size:2.2rem}
+.grande .open{overflow-wrap:anywhere;gap:6px;max-width:100%}
+.grande #catalogo h1{font-size:2.1rem;overflow-wrap:anywhere}
+@media(prefers-contrast:more){:root{--bordo:var(--testo);--testo-tenue:var(--testo)}button{outline:1px solid currentColor;outline-offset:-1px}}
+@media(prefers-reduced-transparency:reduce){dialog::backdrop{background:var(--fondo)}}
+</style>
+<header><div class="bar"><b>Designer UX UI <span> / 1.4</span></b><div class="choice" role="group" aria-label="Direzione grafica">
+<button id="singola" aria-pressed="true">Opera singola</button><button id="insieme" aria-pressed="false">Catalogo</button></div>
+<button id="testo" type="button" aria-pressed="false" aria-label="Testo grande" title="Testo grande"><span aria-hidden="true">A<span>A</span></span><span class="etichetta">Testo grande</span></button>
+<button id="tema" aria-pressed="false" aria-label="Tema scuro">
+<svg aria-hidden="true" viewBox="0 0 24 24"><path class="luna" d="M20.7 14.6A9.2 9.2 0 0 1 9.4 3.3a9.1 9.1 0 1 0 11.3 11.3Z"/><g class="sole"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></g></svg>
+Tema scuro</button></div></header>
+<main>
+<div class="brand"><strong><span class="logo" aria-hidden="true"></span>Stamperia</strong><span>Edizioni d’arte</span></div>
+<section id="opera" class="hero">
+<div class="copy">
+<div aria-live="polite" aria-atomic="true"><h1 id="titolo"></h1><p id="descrizione"></p><span id="formato" class="dim"></span></div>
+<button class="open" data-detail>Dettagli della stampa <span aria-hidden="true">＋</span></button>
+<div class="controls"><button id="indietro" aria-label="Stampa precedente">←</button><button id="avanti" aria-label="Stampa successiva">→</button><span id="numero"></span></div>
+</div><figure class="stage" id="quadro"></figure>
+</section>
+<section id="catalogo" hidden><h1>Le stampe</h1><div id="archivio"><div class="grid" id="lista"></div>
+<section id="dettaglio" aria-labelledby="titoloDettaglio" hidden>
+<button id="torna"><span aria-hidden="true">←</span> Tutte le stampe</button>
+<div id="schedaInterna" class="sheet" aria-live="polite"></div></section></div></section>
+</main>
+<footer><p id="nota"></p><small>Progetto dimostrativo di una stamperia immaginaria</small></footer>
+<dialog aria-labelledby="titoloScheda" id="scheda"><button class="close" aria-label="Chiudi scheda" id="chiudi">×</button><div class="sheet" id="foglio"></div></dialog>
+<script>
+const $=id=>document.getElementById(id);
+function tema(scuro){
+ document.documentElement.dataset.tema=scuro?'scuro':'chiaro';
+ $('tema').setAttribute('aria-pressed',String(scuro));
+}
+tema(window.matchMedia('(prefers-color-scheme: dark)').matches);
+$('tema').onclick=()=>tema($('tema').getAttribute('aria-pressed')!=='true');
+$('testo').onclick=()=>{
+ const on=document.documentElement.classList.toggle('grande');
+ $('testo').setAttribute('aria-pressed',String(on));
+};
+const opere=[
+ ['Marea','Un sole rosso fra onde di inchiostro blu.','50 × 70 cm','Blu oltremare e rosso vermiglio','#ffe5bb'],
+ ['Orbita','Dischi concentrici su un fondo rosa.','35 × 49 cm','Verde pino e arancio','#ffc1c3'],
+ ['Ritmo','Un intreccio di archi su carta gialla.','40 × 56 cm','Viola e rosso ciliegia','#f6d54d']
+];
+const repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+let uid=0;
+function poster(i){
+ const id='n'+(++uid);
+ const common='<rect width="500" height="700" fill="'+opere[i][4]+'"/>';
+ let ink;
+ if(i===0){
+ ink='<circle cx="250" cy="248" r="189" fill="#ed4424"/>'+repeat(15,j=>'<path d="M -70 '+(318+j*31)+' q 80 -74 160 0 t 160 0 t 160 0 t 160 0" fill="none" stroke="#112f79" stroke-width="'+(13+j*.65)+'"/>');
+ }else if(i===1){
+ ink='<circle cx="141" cy="166" r="109" fill="#e84b14"/><circle cx="364" cy="547" r="108" fill="#e84b14"/>'+repeat(14,j=>'<ellipse cx="250" cy="350" rx="'+(30+j*13)+'" ry="'+(70+j*20)+'" fill="none" stroke="#03443a" stroke-width="8" transform="rotate(32 250 350)"/>');
+ }else{
+ ink=repeat(8,j=>'<path d="M '+(-180+j*33)+' 705 V 305 a 242 242 0 0 1 484 0 v 400" fill="none" stroke="#47208d" stroke-width="16"/>')+repeat(8,j=>'<path d="M '+(-12+j*33)+' -5 V 395 a 242 242 0 0 0 484 0 V -5" fill="none" stroke="#c82043" stroke-width="16"/>');
+ }
+ return '<svg class="art" role="img" aria-label="'+opere[i][1]+'" viewBox="0 0 500 700"><defs><filter id="'+id+'"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/></filter></defs>'+common+ink+'<rect width="500" height="700" filter="url(#'+id+')" opacity=".21" style="mix-blend-mode:multiply"/></svg>'
+}
+let current=0;
+function show(i){
+ current=(i+3)%3;
+ const [name,desc,size]=opere[current];
+ $('titolo').textContent=name;$('descrizione').textContent=desc;
+ $('formato').textContent='Serigrafia a due colori, '+size;$('quadro').innerHTML=poster(current);
+ $('numero').textContent=(current+1)+' di 3';
+}
+function mode(grid){
+ if(!grid)closeInline(false);
+ $('opera').hidden=grid;$('catalogo').hidden=!grid;
+ $('singola').setAttribute('aria-pressed',String(!grid));$('insieme').setAttribute('aria-pressed',String(grid));
+ $('nota').textContent=grid?'Per confrontare formati e soggetti sceglierei il catalogo. I titoli compatti lasciano spazio alle opere. Su telefono ogni stampa ha la sua riga.':'Per presentare una nuova serie sceglierei l’opera singola. Il titolo in caratteri con grazie accompagna la stampa. Le altre opere si scoprono una alla volta.';
+}
+let activeCard=null;
+function closeInline(restore){
+ if(!activeCard)return;
+ const item=activeCard;
+ activeCard=null;
+ $('archivio').classList.remove('aperto');
+ $('dettaglio').hidden=true;
+ item.setAttribute('aria-expanded','false');
+ if(restore){item.focus();item.scrollIntoView({block:'nearest'})}
+}
+function selectPrint(i,item){
+ if(activeCard===item){closeInline(true);return}
+ closeInline(false);
+ activeCard=item;
+ item.setAttribute('aria-expanded','true');
+ $('schedaInterna').innerHTML=detail(i,'titoloDettaglio');
+ $('dettaglio').hidden=false;
+ $('archivio').classList.add('aperto');
+ if(!$('lista').getClientRects().length){
+  $('torna').focus({preventScroll:true});
+  $('dettaglio').scrollIntoView({block:'start'});
+ }
+}
+$('torna').onclick=()=>closeInline(true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('scheda').open&&activeCard)closeInline(true)});
+function detail(i,id){
+ const [name,desc,size,inks]=opere[i];
+ return poster(i)+'<div><h2 id="'+id+'">'+name+'</h2><p>'+desc+'</p><dl><dt>Formato</dt><dd>'+size+'</dd><dt>Tecnica</dt><dd>Serigrafia a due colori</dd><dt>Inchiostri</dt><dd>'+inks+'</dd></dl></div>';
+}
+function openDetail(i){
+ $('foglio').innerHTML=detail(i,'titoloScheda');
+ $('scheda').showModal();$('scheda').scrollTop=0;
+}
+$('lista').innerHTML=opere.map(([name,desc,size],i)=>'<button data-detail class="card" aria-expanded="false" aria-controls="dettaglio" aria-label="Dettagli della stampa '+name+'">'+poster(i)+'<span><span class="name"><span>'+name+'</span><span aria-hidden="true">＋</span></span><span class="dim">'+size+'</span><span class="spec">'+desc+'</span></span></button>').join('');
+document.querySelectorAll('.card').forEach((item,i)=>item.onclick=()=>selectPrint(i,item));
+document.querySelector('.open').onclick=()=>openDetail(current);
+$('chiudi').onclick=()=>$('scheda').close();
+$('avanti').onclick=()=>show(current+1);$('indietro').onclick=()=>show(current-1);
+$('singola').onclick=()=>mode(false);$('insieme').onclick=()=>mode(true);
+show(0);mode(false);
+</script></html>
