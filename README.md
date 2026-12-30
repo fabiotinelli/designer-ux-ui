@@ -25,15 +25,17 @@ La skill aiuta a trovare e correggere problemi. Non certifica la conformità a n
 
 ## Installazione
 
-Nella sezione **Releases** scegli un solo archivio in base al metodo di installazione disponibile.
+Funziona con Claude, ChatGPT, Codex, Gemini, Cursor, Grok Build, GitHub Copilot e altri assistenti che leggono le skill.
 
-| Archivio | Come usarlo |
+**[Segui la guida per il tuo programma](INSTALLAZIONE.md)**
+
+| Archivio nelle [Releases](https://github.com/fabiotinelli/designer-ux-ui/releases/latest) | A cosa serve |
 |---|---|
-| `Designer-UX-UI-1.5-skill.zip` | Carica lo ZIP nel pannello delle skill. Per installarla a mano, estrai la cartella `designer-ux-ui` nella directory delle skill. |
-| `Designer-UX-UI-1.5-catalogo.zip` | Estrai lo ZIP. Aggiungi la cartella `designer-ux-ui` come catalogo locale e installa la voce **Designer UX UI**. |
-| `Designer-UX-UI-1.5-plugin.zip` | Estrai lo ZIP. Passa la cartella `designer-ux-ui` all'opzione `--plugin-dir` del tuo ambiente da terminale. |
+| `Designer-UX-UI-1.5-skill.zip` | La skill. Va bene quasi sempre. |
+| `Designer-UX-UI-1.5-catalogo.zip` | Catalogo locale per Codex. |
+| `Designer-UX-UI-1.5-plugin.zip` | Plugin per Claude Code. |
 
-La versione 1.5 usa l'identificativo `designer-ux-ui`. Se avevi già installato un'edizione precedente, disattivala per evitare due attivazioni sulla stessa richiesta.
+Se avevi già installato un'edizione precedente, disattivala per evitare due attivazioni sulla stessa richiesta.
 
 ## Come usarla
 
