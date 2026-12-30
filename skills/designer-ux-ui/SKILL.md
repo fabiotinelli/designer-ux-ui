@@ -58,6 +58,8 @@ Usa italiano naturale quando pertinente. Componi con testi, date e importi reali
 
 Trova un tratto specifico del soggetto, come il taglio di una fotografia, la trama della carta o la colonna di valori da confrontare. Fanne il punto dominante. Se basta cambiare il nome del cliente per riutilizzare tutto, rivedi la scelta generica.
 
+Il punto dominante dipende dallo scopo. Dove si deve desiderare, guida l'immagine e i comandi non la spezzano. Dove si deve capire, può essere l'insieme: in un riepilogo quattro valori di pari peso funzionano meglio di un numero gigante, se nessuno conta più degli altri. Per scelte simili guarda i [casi](references/35-casi.md).
+
 Fra due varianti cambia composizione, voce tipografica e posizione dell'azione. Devono distinguersi anche in scala di grigi. Spiega cosa si vede prima, come si procede e cosa riceve meno spazio. Motiva la preferenza in base all'obiettivo.
 
 | Schermata | Scelta di partenza |
@@ -92,6 +94,7 @@ Vanno bene solo se li chiede il marchio o il brief.
 3. **Tutti gli stati**: vuoto, caricamento, parziale, errore, offline, permesso negato, testi lunghi, 0/1/molti elementi.
 4. **HTML nativo prima di ARIA**: `<button>`, `<label>`, `<dialog>`, `<details>`. Attenzione alle classi CSS che si annullano a vicenda.
 5. **Misura e guarda.** Esegui il controllo automatico, apri gli screenshot, correggi i problemi reali e ripeti. Cerca ciò che lo script non vede: lettere che si toccano tra due righe di un titolo grande, vuoti che separano testi legati. Poi togli una decorazione.
+6. **Secondo sguardo.** Riguarda la proposta come se fosse di un altro. Trova il solo punto più debole, indica dove si vede e rifai soltanto quello. Se il dopo non è chiaramente meglio, torna al prima. Vale per schermate nuove e rifacimenti, non per le microcorrezioni. Metodo nella scheda [34](references/34-secondo-sguardo.md).
 
 ## Regole comuni di composizione
 
@@ -148,7 +151,7 @@ Evento in secondo piano                    → badge
 python3 <cartella della skill>/scripts/controlla.py pagina.html --out controllo
 ```
 
-Accetta un file o un indirizzo, apre la pagina a 320, 390 e 1280px, salva gli screenshot e misura contrasto, scorrimento orizzontale, etichette, bersagli, focus, testo alternativo e titoli. Non clicca nulla.
+Accetta un file o un indirizzo, apre la pagina a 320, 390 e 1280px, salva gli screenshot, anche sfocati per giudicare la gerarchia, e misura contrasto, scorrimento orizzontale, etichette, bersagli, focus, testo alternativo e titoli. Non clicca nulla.
 
 - Leggi l'esito con giudizio: verifica ogni segnalazione prima di riportarla e scarta i falsi allarmi.
 - Vede solo la schermata iniziale. Per finestre, errori e stati vuoti prepara una pagina già in quello stato.
@@ -175,13 +178,15 @@ Aggiungi un giudizio visivo: gerarchia, carattere, segni di design generico. Dis
 
 ## Schede di approfondimento
 
-Apri solo quelle che toccano il compito, di solito da una a tre. In italiano: 00, 07, 09 e da 27 a 33. Le altre sono in inglese: i loro testi di esempio vanno riscritti in italiano naturale seguendo la 09, mai tradotti alla lettera. Il loro CSS serve a spiegare: non copiarne colori, caratteri e stile. Se una scheda contraddice questo file, vale questo file.
+Apri solo quelle che toccano il compito, di solito da una a tre. In italiano: 00, 07, 09 e da 27 a 35. Le altre sono in inglese: i loro testi di esempio vanno riscritti in italiano naturale seguendo la 09, mai tradotti alla lettera. Il loro CSS serve a spiegare: non copiarne colori, caratteri e stile. Se una scheda contraddice questo file, vale questo file.
 
 | Argomento | Scheda |
 |---|---|
 | Utenti italiani: abitudini, formati, codice fiscale, pagamenti, obblighi, cookie | [00](references/00-italia.md) |
 | Siti di Comuni, scuole ed enti pubblici | [29](references/29-siti-istituzionali.md) |
 | Siti vetrina, eventi e botteghe con carattere italiano | [28](references/28-gusto-italiano.md) |
+| Casi veri: che cosa è stato scelto e perché | [35](references/35-casi.md) |
+| Criticare la propria proposta prima di consegnarla | [34](references/34-secondo-sguardo.md) |
 | Euristiche di Nielsen, principi | [01](references/01-core-principles.md) |
 | Fitts, Hick, Jakob e altre leggi | [02](references/02-laws-of-ux.md) |
 | WCAG 2.2, ARIA, screen reader | [03](references/03-accessibility.md) |

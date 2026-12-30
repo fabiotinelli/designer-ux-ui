@@ -136,6 +136,10 @@ def main():
             if r and r.status >= 400: sys.exit(f'La pagina risponde {r.status}: niente da controllare.')
             pg.wait_for_timeout(600)
             pg.screenshot(path=str(out / f'schermata-{w}.png'), full_page=True)
+            # prima schermata sfocata e in grigio: mostra che cosa emerge davvero
+            pg.evaluate("document.documentElement.style.filter='grayscale(1) blur(9px)'")
+            pg.screenshot(path=str(out / f'sfocata-{w}.png'))
+            pg.evaluate("document.documentElement.style.filter=''")
             for x in pg.evaluate(JS): trovati.setdefault((x['g'], x['t'], x['dove'], x['d']), []).append(w)
             if w == larg[-1]:
                 visti = []
