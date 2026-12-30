@@ -1,11 +1,13 @@
 ---
 name: designer-ux-ui
-description: "Da usare per progettare e rifinire interfacce visive, componenti, layout responsive, temi e varianti grafiche per siti, cataloghi, gestionali e app native su telefono, tablet e desktop. Esempi di richieste sono «rifai la grafica», «sembra un template», «sistema la versione mobile», «progetta questa schermata». Esclude audit UX completi, ricerca utenti, analytics, collaudo automatico, backend e logica applicativa."
+description: "Progetta, rifinisce e revisiona interfacce in italiano per siti, landing, cataloghi, gestionali, dashboard, plugin WordPress, app native, totem e siti di Comuni, scuole ed enti pubblici. Da usare per schermate, layout responsive, temi, componenti, moduli, tabelle, menu, icone, testi dei pulsanti e accessibilità WCAG 2.2. Esempi di richieste sono «rifai la grafica», «sembra un template», «sembra fatto dall'AI», «sistema la versione mobile», «controlla questa pagina», «non si capisce», «progetta questa schermata». Esclude backend, logica applicativa, sicurezza e revisione del codice."
 ---
 
 # Designer UX UI
 
-Rendi riconoscibile il prodotto e immediatamente leggibile l'azione principale. Applica le regole comuni e scegli le indicazioni pertinenti al dispositivo e al tipo di interazione.
+Rendi riconoscibile il prodotto e immediatamente leggibile l'azione principale. L'estetica da sola produce pagine belle che confondono, le regole da sole producono pagine corrette e tutte uguali. Qui lavorano insieme.
+
+**Il punto di partenza è italiano.** Salvo indicazioni diverse, chi usa l'interfaccia vive in Italia: testi pensati in italiano e non tradotti, date, prezzi e abitudini di qui. Italiano non vuol dire cartolina: niente tricolori, ulivi e corsivi da menu.
 
 ## Scegli la misura dell'intervento
 
@@ -15,10 +17,32 @@ Rendi riconoscibile il prodotto e immediatamente leggibile l'azione principale. 
 | Direzione già scelta o richiesta di una sola soluzione | Una composizione rifinita dentro i vincoli dati. |
 | Prodotto esistente | Conserva identità visiva, contenuti, azioni, ordine significativo e contratti dei componenti. |
 | Microcorrezione | Modifica solo l'elemento richiesto. Osserva gli elementi adiacenti. |
-| Parere su un'immagine | Indica fino a tre interventi visivi per impatto. Separa ciò che vedi da ciò che richiede altre schermate. |
-| Richiesta mista | Applica questa skill alla presentazione. Lascia ricerca, audit, analisi dati, collaudo e logica alle attività pertinenti. |
+| Parere su un'immagine | Fino a tre interventi per impatto. Separa ciò che vedi da ciò che richiede altre schermate. |
+| Controllo di una pagina | Segui «Revisionare». Modifica i file solo se richiesto. |
+| Richiesta mista | Applica questa skill all'interfaccia. Lascia analisi dati, backend e logica alle attività pertinenti. |
 
-Se sono richieste anteprime, rendile confrontabili a parità di contenuti e larghezza. Se è richiesta l'implementazione grafica, usa lo stack esistente e realizza la proposta scelta o consigliata. Rispetta il formato richiesto. Con il solo testo descrivi la disposizione reale degli elementi. Dichiara esclusivamente le verifiche effettuate.
+Se sono richieste anteprime, rendile confrontabili a parità di contenuti e larghezza. Se è richiesta l'implementazione, usa lo stack esistente. Con il solo testo descrivi la disposizione reale degli elementi. Dichiara esclusivamente le verifiche effettuate.
+
+## Riconosci la schermata
+
+Il peso tra estetica e usabilità cambia con lo scopo.
+
+| Tipo | Esempi | Cosa conta di più |
+|---|---|---|
+| **Vetrina** | landing, portfolio, sito di un evento | Identità visiva. Osa in un punto. |
+| **Strumento** | gestionale, dashboard, pannello admin | Velocità e chiarezza. L'identità sta in caratteri, colori e testi, non negli effetti. |
+| **Istituzionale** | Comune, scuola, ASL, ente pubblico | Regole AgID e modelli ufficiali. Apri **prima** la scheda [29](references/29-siti-istituzionali.md): il piano visivo libero non si applica. |
+| **Misto** | area clienti, social di un evento, checkout | Vetrina all'ingresso, strumento appena l'utente deve fare qualcosa. |
+
+**Quando le regole si scontrano**, segui quest'ordine:
+
+1. obblighi di legge e, per gli enti pubblici, linee guida e modelli ufficiali;
+2. ciò che l'utente ha chiesto in modo esplicito;
+3. accessibilità e possibilità di completare il compito;
+4. il design system già presente nel progetto;
+5. originalità visiva.
+
+Se una richiesta va contro un obbligo, dillo prima di costruire e proponi la versione che lo rispetta. Se danneggia l'accessibilità, eseguila ma di' chiaramente chi resta escluso e proponi l'alternativa più vicina.
 
 ## Parti dal prodotto
 
@@ -27,6 +51,8 @@ Ricava soggetto, pubblico, dispositivo, contenuto dominante, azione e vincoli. C
 Segui la piattaforma di destinazione. Nelle app native parti dai componenti di sistema. Se esiste un tema di progetto, riusa i suoi stili. Sul web rispetta le convenzioni del browser anche da telefono. Per un prodotto multipiattaforma conserva identità, contenuti e nomi delle azioni. Adatta navigazione, controlli e densità a ogni ambiente.
 
 Usa italiano naturale quando pertinente. Componi con testi, date e importi realistici. Segnala i dati dimostrativi. Evita testimonianze, prezzi, località o promesse inventati. Rappresenta un luogo attraverso dettagli autentici del mestiere e della lingua.
+
+**Prima di allineare o uniformare qualcosa**, chiediti se la differenza ha un significato. Un rientro può indicare la gerarchia. Se il dubbio resta, chiedi.
 
 ## Direzione artistica
 
@@ -42,6 +68,31 @@ Fra due varianti cambia composizione, voce tipografica e posizione dell'azione. 
 | Modulo o pannello | Raggruppa campi correlati. Affianca istruzioni ed errori al campo interessato. |
 | App, tablet o totem | Considera distanza di lettura, altezza dei comandi e uso con una mano. |
 
+### Segni di design generico da evitare
+
+Vanno bene solo se li chiede il marchio o il brief.
+
+- Gradienti viola/indaco, effetto vetro, bagliori come decorazione
+- Fondo crema con serif ad alto contrasto e accento terracotta
+- Fondo quasi nero con un solo accento acido
+- Finto giornale: filetti ovunque, angoli vivi, colonne fitte
+- Tutto dentro card identiche, stessa ombra e stesso raggio, card dentro card
+- Etichetta in MAIUSCOLO spaziato sopra ogni titolo; numeri 01/02/03 dove non c'è una sequenza
+- Una sola parola del titolo in corsivo o colorata
+- Emoji al posto delle icone; freccia → su ogni link
+- Dissolvenza dal basso su ogni sezione, hover su ogni card
+- Numero gigante, etichetta piccola e gradiente come apertura
+- Pulsanti tutti con lo stesso peso
+- Grigio su grigio spacciato per minimalismo
+
+## Costruire
+
+1. **Contesto e riuso.** Come in «Parti dal prodotto».
+2. **Piano visivo breve**, se manca uno stile: 4–6 colori con codice, caratteri e loro ruolo, idea di layout, un solo elemento memorabile. Se andrebbe bene per un'azienda qualunque, cambia la parte generica prima di scrivere codice.
+3. **Tutti gli stati**: vuoto, caricamento, parziale, errore, offline, permesso negato, testi lunghi, 0/1/molti elementi.
+4. **HTML nativo prima di ARIA**: `<button>`, `<label>`, `<dialog>`, `<details>`. Attenzione alle classi CSS che si annullano a vicenda.
+5. **Misura e guarda.** Esegui il controllo automatico, apri gli screenshot, correggi i problemi reali e ripeti. Cerca ciò che lo script non vede: lettere che si toccano tra due righe di un titolo grande, vuoti che separano testi legati. Poi togli una decorazione.
+
 ## Regole comuni di composizione
 
 - **Gerarchia e griglia.** Ordina i primi tre punti di attenzione. Allinea titoli, contenuti e comandi collegati. Usa margini fluidi e larghezza massima. Parti da una scala di spazi coerente, ad esempio 4, 8, 12, 16, 24, 32, 48 e 64 px sul web. Separa i gruppi più dei loro elementi.
@@ -50,66 +101,121 @@ Fra due varianti cambia composizione, voce tipografica e posizione dell'azione. 
 - **Immagini e icone.** Definisci rapporto, punto focale e ritaglio per formato. Proteggi volti, dettagli e testi sovrapposti. Senza foto utilizzabili scegli tipografia o disegno originale. Mantieni famiglia, peso e ingombro ottico delle icone. Aggiungi un verbo alle azioni ambigue.
 - **Movimento.** Mostra il nesso fra gesto e risultato. Con movimento ridotto mantieni il riscontro tramite forma e testo.
 
-## Navigazione e spazio disponibile
+## Regole di usabilità
 
-- **Telefono.** Riserva le schede alle destinazioni stabili. «Ordini» è una sezione. «Nuovo ordine» è un pulsante nella barra degli strumenti o vicino all'elenco. Usa etichette brevi. Conserva il punto raggiunto in ogni sezione. Affianca ai gesti importanti un comando visibile.
-- **Tablet.** Considera la finestra effettiva, anche ridimensionata. Con spazio sufficiente usa barra laterale, elenco e dettaglio. Evidenzia la selezione in ogni colonna. Restringendo la finestra mostra il dettaglio corrente con ritorno all'elenco. Mantieni filtri e posizione. Prevedi tocco, tastiera e puntatore.
-- **Desktop.** Lascia ridimensionare la finestra. Usa la barra laterale per orientarsi, la barra degli strumenti per le azioni frequenti e i menu per rendere reperibili i comandi e le scorciatoie. Mantieni leggibili selezione e focus anche in viste dense. Prevedi lo zoom del contenuto quando utile.
+Misure per il web, in pixel CSS. Per app native usa la scheda [32](references/32-dispositivi-e-app-native.md).
 
-Lo sfondo può arrivare ai bordi. Tieni testo essenziale e controlli nella zona sicura definita dal sistema. Controlla rotazione, tastiera a schermo e barre sovrapposte.
+**Lettura.** Testo da 16px, interlinea 1.4–1.6, righe da 50–75 caratteri.
 
-### Testo e comandi nativi
+**Contrasto.** 4.5:1 per il testo; 3:1 per testo grande (da 24px, o 18.66px grassetto), bordi dei controlli, icone e focus. Il colore non è mai l'unico segnale.
 
-Identifica le unità della piattaforma prima di definire la griglia. Usa le sue dimensioni predefinite. In assenza di specifiche, questi sono esempi da provare nel contesto d'uso.
+**Interazione.** Riscontro visibile entro 100ms. Transizioni 150–300ms, massimo 500ms. Il movimento spiega un cambiamento o dirige l'attenzione; rispetta `prefers-reduced-motion`. Niente funzioni disponibili solo in hover.
 
-| Ambiente | Corpo del testo | Area di interazione |
-|---|---|---|
-| Interfaccia tattile in punti | 17 pt | 44 × 44 pt |
-| Finestra con puntatore in punti | 13 pt | 28 × 28 pt |
-| Interfaccia tattile in unità indipendenti dalla densità | Stile di lettura scalabile in sp | 48 × 48 dp |
+**Tastiera e tocco.** Tutto raggiungibile da tastiera, focus visibile e mai coperto da barre fisse. Bersagli minimo 24×24px, consigliati 44–48 al tocco.
 
-Evita conversioni dirette tra punti, dp e pixel CSS. Amplia l'area attiva delle icone piccole senza sovrapporla ai comandi vicini. Su dispositivi ibridi dimensiona per il tocco.
+**Moduli.** Etichetta sopra il campo, mai solo placeholder. Chiedi solo ciò che serve. Controlla all'uscita dal campo, e durante la digitazione solo dopo un errore. Lascia attivo il pulsante di invio: se manca qualcosa, mostra gli errori e porta il focus sul primo. Disabilitalo solo durante l'invio, per evitare i doppi.
 
-Rispetta la dimensione del testo scelta nel sistema anche per caratteri personalizzati. Coordina peso e scala dei simboli con il testo. Con testo grande, porta prezzo o data sotto il titolo, consenti più righe e mantieni visibile l'azione.
+**Navigazione.** Si vede sempre dove ci si trova. Circa 5–7 voci su desktop, 3–5 nella barra mobile. Su desktop non nascondere il menu principale.
 
-### Superfici e interruzioni
+**Annulla prima di conferma.** Le azioni comuni e recuperabili si eseguono subito, con "Annulla" a portata. La finestra di conferma è per ciò che è raro e definitivo.
 
-Usa colori semantici dinamici di sistema. Per i colori proprietari verifica aspetto chiaro, scuro e contrasto aumentato. Affida al sistema le eventuali trasparenze della navigazione e dei comandi sovrapposti. Mantieni semplici le superfici di articoli, tabelle e schede. Verifica la leggibilità su immagini chiare e scure, con contrasto elevato, trasparenze e movimento ridotti. Per superfici personalizzate offri un fondo opaco quando la trasparenza è ridotta.
+**Notifiche.** I toast spariscono in 4–8s, tranne errori e quelli con un'azione. Chiedi il permesso push dopo che l'utente ha visto il valore.
 
-Per poche opzioni legate a un comando usa un riquadro ancorato (popover) dove c'è spazio. Per un compito breve e circoscritto usa un pannello temporaneo (sheet), uno alla volta. Se serve consultare l'elenco mentre si modifica, preferisci un pannello affiancato. Riserva gli avvisi alle decisioni importanti. Per azioni comuni reversibili privilegia «Annulla». Tra pulsanti equivalenti evidenzia la scelta preferita con lo stile, mantenendo dimensioni coerenti.
+**Testi.** Per ogni schermata in italiano apri la scheda [09](references/09-ux-writing.md): niente "con successo", "Oops" o frasi che suonano tradotte. Scrivi dal punto di vista di chi usa, non del sistema. Verbi precisi: "Salva modifiche", non "Invia". Stesso nome dal pulsante alla conferma. Gli errori dicono cosa è successo e come rimediare. Uno schermo vuoto propone la prossima azione. Usa contenuti realistici, senza inventare recensioni, clienti o numeri presentati come veri.
 
-## Temi e componenti adattivi
+**Onestà.** Accetta e rifiuta con pari evidenza. Caselle facoltative non spuntate. Disdire è facile quanto iscriversi. Nessuna urgenza o scarsità falsa.
 
-Assegna nomi ai colori in base alla funzione. Riusa i nomi del progetto quando esistono. Fai cambiare insieme il fondo e il contenuto al cambio di tema.
+**AI nel prodotto.** Contenuti generati riconoscibili, con ferma, modifica e annulla.
 
-| Elemento | Ruoli |
+### Scelte rapide
+
+```
+Azione recuperabile                        → esegui, poi offri Annulla
+Azione definitiva, oppure 1-3 campi        → finestra modale
+Modifica guardando il contesto             → pannello laterale
+Creazione complessa o molti passaggi       → pagina intera
+
+Va risolto subito                          → modale
+Urgente ma non blocca                      → banner fisso
+Azione riuscita                            → toast 4-8s
+Errore o azione da compiere                → messaggio che resta
+Evento in secondo piano                    → badge
+```
+
+## Controllo automatico
+
+```bash
+python3 <cartella della skill>/scripts/controlla.py pagina.html --out controllo
+```
+
+Accetta un file o un indirizzo, apre la pagina a 320, 390 e 1280px, salva gli screenshot e misura contrasto, scorrimento orizzontale, etichette, bersagli, focus, testo alternativo e titoli. Non clicca nulla.
+
+- Leggi l'esito con giudizio: verifica ogni segnalazione prima di riportarla e scarta i falsi allarmi.
+- Vede solo la schermata iniziale. Per finestre, errori e stati vuoti prepara una pagina già in quello stato.
+- Non giudica gerarchia, testi, estetica né se il compito si capisce: è la parte che spetta a te, guardando gli screenshot.
+- Se non parte, o se la pagina richiede un accesso, controlla a mano e scrivi cosa è rimasto fuori. Non chiedere password.
+
+## Revisionare
+
+1. Stabilisci il contesto come sopra.
+2. Guarda la schermata vera ed esegui il controllo automatico quando hai codice o indirizzo. Se hai solo uno screenshot, lavora su quello: segna come "da misurare" contrasto, dimensioni e tastiera, senza inventare valori.
+3. Percorri il compito principale da tastiera. Prova gli estremi: 320px, zoom 200%, testo lungo, dati vuoti, dati enormi, rete lenta, errore.
+4. Elenca i problemi per danno all'utente, non per ordine di checklist:
+
+```
+[Bloccante|Grave|Minore] Cosa non va, chi ne soffre e come
+  Dove: schermata/componente o file:riga
+  Correzione: modifica concreta
+  Rif.: criterio WCAG o scheda
+```
+
+**Bloccante** impedisce di finire il compito, oppure esclude chi usa tastiera o screen reader. Apri con i 3 interventi che rendono di più. Se non c'è nulla di serio dillo, senza inventare problemi. Separa ciò che hai visto da ciò che supponi. Modifica i file solo se ti è stato chiesto.
+
+Aggiungi un giudizio visivo: gerarchia, carattere, segni di design generico. Distingui i difetti dalle preferenze.
+
+## Schede di approfondimento
+
+Apri solo quelle che toccano il compito, di solito da una a tre. In italiano: 00, 07, 09 e da 27 a 33. Le altre sono in inglese: i loro testi di esempio vanno riscritti in italiano naturale seguendo la 09, mai tradotti alla lettera. Il loro CSS serve a spiegare: non copiarne colori, caratteri e stile. Se una scheda contraddice questo file, vale questo file.
+
+| Argomento | Scheda |
 |---|---|
-| Pagina | `pagina` e `testo-pagina` |
-| Azione primaria | `azione` e `testo-azione` |
-| Filtro selezionato | `selezione` e `testo-selezione` con spunta |
-| Errore | `errore` e `testo-errore` con messaggio |
+| Utenti italiani: abitudini, formati, codice fiscale, pagamenti, obblighi, cookie | [00](references/00-italia.md) |
+| Siti di Comuni, scuole ed enti pubblici | [29](references/29-siti-istituzionali.md) |
+| Siti vetrina, eventi e botteghe con carattere italiano | [28](references/28-gusto-italiano.md) |
+| Euristiche di Nielsen, principi | [01](references/01-core-principles.md) |
+| Fitts, Hick, Jakob e altre leggi | [02](references/02-laws-of-ux.md) |
+| WCAG 2.2, ARIA, screen reader | [03](references/03-accessibility.md) |
+| Nomi dei colori, tema chiaro e scuro, stati dei componenti | [33](references/33-temi-e-componenti.md) |
+| Tipografia, colore, spazi | [04](references/04-visual-design.md) |
+| Struttura, menu, mappa del sito | [05](references/05-information-architecture.md) |
+| Micro-interazioni, animazioni, gesti | [06](references/06-interaction-design.md) |
+| Moduli e validazione | [07](references/07-forms-and-inputs.md) |
+| Telefono, tablet, desktop, app native | [32](references/32-dispositivi-e-app-native.md) |
+| Mobile sul web | [08](references/08-mobile-ux.md) |
+| Testi dell'interfaccia | [09](references/09-ux-writing.md) |
+| Interviste, test con utenti, metriche | [10](references/10-user-research.md) |
+| Design system e token | [11](references/11-design-systems.md) |
+| Presenza in tempo reale | [12a](references/12a-presence-awareness.md) |
+| Sincronizzazione, offline, conflitti | [12b](references/12b-conflict-resolution-sync.md) |
+| Lavagne e canvas | [13a](references/13a-canvas-navigation.md), [13b](references/13b-canvas-objects-performance.md) |
+| Chat e funzioni AI | [14](references/14-ai-ux-patterns.md) |
+| Dark pattern, consenso, abbonamenti | [15](references/15-ethical-design.md) |
+| Primo accesso, stati vuoti | [16](references/16-onboarding.md) |
+| Notifiche | [17](references/17-notifications.md) |
+| Grafici e dashboard | [18](references/18-data-visualization.md) |
+| Ricerca e filtri | [19](references/19-search-ux.md) |
+| Tono emotivo e fiducia | [20](references/20-emotional-design.md) |
+| Tabelle, azioni multiple | [21](references/21-data-tables.md) |
+| Caricamento, immagini, prestazioni percepite | [22](references/22-performance-ux.md) |
+| Più lingue, destra-sinistra | [23](references/23-internationalization.md) |
+| Voce e input misti | [24](references/24-voice-and-multimodal.md) |
+| QR e codici a barre | leggere [25a](references/25a-barcode-camera-scanning.md), flussi [25b](references/25b-barcode-scanner-workflows.md), mostrare [25c](references/25c-barcode-display.md) |
+| Metodo Apple (HIG): principi, avvisi, vetro, app per iPhone, totem | [30](references/30-metodo-apple.md) |
+| Icone: quando, quale famiglia, allineamento | [31](references/31-icone.md) |
+| Plugin e temi WordPress | [27](references/27-wordpress.md) |
+| Riga di comando e terminale | [26a](references/26a-cli-design.md), [26b](references/26b-terminal-output-and-tui.md) |
 
-Riserva un colore di accento alle informazioni da mettere in evidenza. Separa le superfici con il tono, i confini con bordi, le sovrapposizioni con ombre. Mantieni raggi coerenti per famiglia. Distingui gli angoli interni ed esterni di un gruppo quando chiarisce le relazioni.
-
-Definisci stili per apertura, titoli di sezione, titoli degli elementi, corpo ed etichette. Scegli solo le grandezze necessarie.
-
-«Salva» può avere fondo pieno. Per un'azione secondaria valuta un fondo tenue, un bordo o solo testo. Il filtro «Solo aperti» mostra una spunta finché resta attivo. Nei gestionali preferisci transizioni brevi. Riserva il movimento più evidente a cambiamenti significativi.
-
-Con 3–5 destinazioni equivalenti valuta una barra inferiore nelle finestre strette e una laterale in quelle ampie. Su griglie in dp prova 600, 840, 1200 e 1600 dp come larghezze di confronto. Cambia disposizione in base allo spazio effettivo per contenuti e comandi. Mantieni ordine, nomi, selezione e contesto al passaggio fra elenco e dettaglio.
-
-## Componenti e stati
-
-- **Azioni.** Riusa i componenti esistenti. Distingui azioni distruttive, attesa e indisponibilità. Pressione e passaggio del puntatore sono transitori. Il focus indica dove agirà la tastiera. La selezione resta visibile quando il focus si sposta.
-- **Campi.** Etichetta persistente, eventuale esempio, valore ed errore vicino al campo. Prevedi messaggi multilinea, vuoto, caricamento, conferma e dati parziali.
-- **Tabelle e grafici.** Testo a sinistra, quantità a destra, cifre tabulari e unità esplicite. Distingui zero e dato assente. Privilegia etichette dirette. Mantieni confrontabili le righe.
-
-## Web e rifinitura
-
-Usa unità relative, ad esempio corpo di 1 rem e interlinea 1,5. Separa stile e livello semantico dei titoli. Ridistribuisci strumenti e immagini prima di ridurre il testo. Limita lo scorrimento orizzontale alla tabella se necessario. Nelle pagine a pieno schermo, se usi `viewport-fit=cover`, proteggi i contenuti combinando i margini con gli inset del dispositivo, per esempio `padding-bottom: max(1rem, env(safe-area-inset-bottom, 0px))`. Verifica le barre mobili aperte e chiuse. Evita di imitare i controlli nativi.
-
-Misura il contrasto sui colori effettivi della pagina. Per testo normale verifica almeno 4,5:1, per testo grande 3:1. Per i segni necessari a riconoscere controlli attivi e stati verifica 3:1 sui colori adiacenti. Come riferimento di progetto, assegna ai bersagli almeno 24 × 24 pixel CSS e distanzia i comandi adiacenti. Per il tocco privilegia aree più ampie.
-
-Osserva l'anteprima a 320, 390, 768 e 1280 px e a larghezze intermedie. Prova etichette lunghe, ingrandimento e dati vuoti. Correggi sovrapposizioni, righe isolate, ritagli e azioni nascoste. Consegna la soluzione, motiva le scelte decisive e indica cosa resta da vedere.
+Non citare percentuali di conversione o benchmark come verità generali: proponi di misurare sul prodotto. Origine e licenze in `NOTICE.md`.
 
 ## Esempio facoltativo
 
