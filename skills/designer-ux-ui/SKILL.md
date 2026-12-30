@@ -58,6 +58,8 @@ Usa italiano naturale quando pertinente. Componi con testi, date e importi reali
 
 Trova un tratto specifico del soggetto, come il taglio di una fotografia, la trama della carta o la colonna di valori da confrontare. Fanne il punto dominante. Se basta cambiare il nome del cliente per riutilizzare tutto, rivedi la scelta generica.
 
+Il punto dominante dipende dallo scopo. Dove si deve desiderare, guida l'immagine e i comandi non la spezzano. Dove si deve capire, può essere l'insieme: in un riepilogo quattro valori di pari peso funzionano meglio di un numero gigante, se nessuno conta più degli altri. Per scelte simili guarda i [casi](references/35-casi.md).
+
 Fra due varianti cambia composizione, voce tipografica e posizione dell'azione. Devono distinguersi anche in scala di grigi. Spiega cosa si vede prima, come si procede e cosa riceve meno spazio. Motiva la preferenza in base all'obiettivo.
 
 | Schermata | Scelta di partenza |
@@ -176,13 +178,14 @@ Aggiungi un giudizio visivo: gerarchia, carattere, segni di design generico. Dis
 
 ## Schede di approfondimento
 
-Apri solo quelle che toccano il compito, di solito da una a tre. In italiano: 00, 07, 09 e da 27 a 34. Le altre sono in inglese: i loro testi di esempio vanno riscritti in italiano naturale seguendo la 09, mai tradotti alla lettera. Il loro CSS serve a spiegare: non copiarne colori, caratteri e stile. Se una scheda contraddice questo file, vale questo file.
+Apri solo quelle che toccano il compito, di solito da una a tre. In italiano: 00, 07, 09 e da 27 a 35. Le altre sono in inglese: i loro testi di esempio vanno riscritti in italiano naturale seguendo la 09, mai tradotti alla lettera. Il loro CSS serve a spiegare: non copiarne colori, caratteri e stile. Se una scheda contraddice questo file, vale questo file.
 
 | Argomento | Scheda |
 |---|---|
 | Utenti italiani: abitudini, formati, codice fiscale, pagamenti, obblighi, cookie | [00](references/00-italia.md) |
 | Siti di Comuni, scuole ed enti pubblici | [29](references/29-siti-istituzionali.md) |
 | Siti vetrina, eventi e botteghe con carattere italiano | [28](references/28-gusto-italiano.md) |
+| Casi veri: che cosa è stato scelto e perché | [35](references/35-casi.md) |
 | Criticare la propria proposta prima di consegnarla | [34](references/34-secondo-sguardo.md) |
 | Euristiche di Nielsen, principi | [01](references/01-core-principles.md) |
 | Fitts, Hick, Jakob e altre leggi | [02](references/02-laws-of-ux.md) |
