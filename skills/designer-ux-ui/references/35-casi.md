@@ -62,6 +62,11 @@ Se servono tutte e due, come nel menu di una trattoria, falle convivere invece d
 - **Perché:** lettura immediata, l'occhio non deve cercare.
 - **Da portare via:** raggruppa le opzioni come le pensa chi sceglie.
 
+### Negozio: pulsante vicino al prezzo (test)
+- **Alternativa:** pulsante "Aggiungi al carrello" fisso in fondo allo schermo.
+- **Perché:** in fondo il pollice è già vicino al tasto, e si rischia di aggiungere senza volerlo.
+- **Da portare via:** comodo da raggiungere vuol dire anche facile da toccare per sbaglio. Metti l'azione accanto a ciò che la motiva, qui il prezzo. Se la pagina è lunga e serve un pulsante fisso, distanzialo dai gesti di scorrimento e offri "Annulla". Per pagare o eliminare non basta un tocco solo.
+
 ### Album: foto di misure diverse (test)
 - **Alternativa:** griglia di quadrati uguali.
 - **Perché:** più fascino, più immersiva, invoglia a guardare.
@@ -74,7 +79,7 @@ Se servono tutte e due, come nel menu di una trattoria, falle convivere invece d
 ### Richiesta di informazioni: una domanda alla volta (test)
 - **Alternativa:** tutti i campi in una pagina.
 - **Perché:** stanca meno, riempire i campi fa meno paura.
-- **Da portare via:** vale quando chi scrive è incerto o alla prima volta. Fai vedere quanto manca e conserva le risposte. Chi compila lo stesso modulo ogni giorno lo vuole tutto insieme.
+- **Da portare via:** vale quando chi scrive è incerto o alla prima volta. Fai vedere quanto manca e conserva le risposte. Chi compila lo stesso modulo ogni giorno, per esempio in un gestionale, lo vuole tutto insieme: precisazione discussa e condivisa.
 
 ## Aggiungere un caso
 
