@@ -15,7 +15,7 @@ Scegli il programma che usi. La skill è la stessa per tutti: cambia solo dove s
 | [GitHub Copilot](#github-copilot) | `skill` |
 | [Altri assistenti](#altri-assistenti) | `skill` |
 
-Il file si chiama `Designer-UX-UI-1.5-skill.zip`. Dentro c'è la cartella `designer-ux-ui`: tienila intera, perché `SKILL.md` richiama le schede in `references`.
+Il file si chiama `Designer-UX-UI-1.6-skill.zip`. Dentro c'è la cartella `designer-ux-ui`: tienila intera, perché `SKILL.md` richiama le schede in `references`.
 
 Le voci dei menu cambiano spesso. Se non trovi quella indicata, cerca "Skill" nelle impostazioni del programma. Istruzioni controllate il 30 dicembre 2026.
 
@@ -25,7 +25,7 @@ Le voci dei menu cambiano spesso. Se non trovi quella indicata, cerca "Skill" ne
 
 1. Nelle impostazioni, in **Capabilities** (Funzionalità), attiva l'esecuzione di codice e la creazione di file.
 2. Apri **Plugins** (Plugin) nella barra laterale, poi **Add › Upload plugin**. In alcune versioni è **Customize › Skills › Upload skill**.
-3. Carica `Designer-UX-UI-1.5-skill.zip` così com'è, senza estrarlo.
+3. Carica `Designer-UX-UI-1.6-skill.zip` così com'è, senza estrarlo.
 4. Controlla che la skill sia attiva.
 
 **Per usarla:** scrivi `/`, scegli `designer-ux-ui` e aggiungi la richiesta.
@@ -162,4 +162,4 @@ Prima di installare una skill, questa compresa, dai un'occhiata ai file: sono is
 
 ## Cosa è stato provato
 
-Con la versione 1.5: Gemini CLI, Codex (catalogo) e validazione del plugin per Claude Code. Le altre istruzioni seguono la documentazione ufficiale dei programmi e non sono state provate una per una.
+Con la versione 1.5, installata allo stesso modo: Gemini CLI, Codex (catalogo) e validazione del plugin per Claude Code. Le altre istruzioni seguono la documentazione ufficiale dei programmi e non sono state provate una per una.

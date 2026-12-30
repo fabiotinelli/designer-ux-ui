@@ -16,6 +16,7 @@ Scarica e apri `Esempio.html` nel browser. In **Catalogo** seleziona **Orbita** 
 
 - **Progettare e rifinire** schermate, temi, componenti e versioni per telefono, tablet e desktop.
 - **Revisionare** una pagina e ordinare i problemi per danno a chi la usa, con una correzione per ognuno.
+- **Criticarsi**: riguarda la propria proposta come se fosse di un altro, trova il punto più debole e rifà solo quello.
 - **Misurare** contrasto, etichette, dimensioni, focus e scorrimento con un controllo automatico facoltativo.
 - **Pensare in italiano**: testi non tradotti, codice fiscale, partita IVA, importi, cookie, recesso.
 - **Riconoscere un sito pubblico** e partire da regole e modelli di AgID e Designers Italia.
@@ -31,9 +32,9 @@ Funziona con Claude, ChatGPT, Codex, Gemini, Cursor, Grok Build, GitHub Copilot 
 
 | Archivio nelle [Releases](https://github.com/fabiotinelli/designer-ux-ui/releases/latest) | A cosa serve |
 |---|---|
-| `Designer-UX-UI-1.5-skill.zip` | La skill. Va bene quasi sempre. |
-| `Designer-UX-UI-1.5-catalogo.zip` | Catalogo locale per Codex. |
-| `Designer-UX-UI-1.5-plugin.zip` | Plugin per Claude Code. |
+| `Designer-UX-UI-1.6-skill.zip` | La skill. Va bene quasi sempre. |
+| `Designer-UX-UI-1.6-catalogo.zip` | Catalogo locale per Codex. |
+| `Designer-UX-UI-1.6-plugin.zip` | Plugin per Claude Code. |
 
 Se avevi già installato un'edizione precedente, disattivala per evitare due attivazioni sulla stessa richiesta.
 
